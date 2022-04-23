@@ -1,0 +1,3 @@
+Welcome to the zphisher wiki!
+L<Instagramaliayse|Instagram.com>
+[[https://github.com/htr-tech/zphisher.git|bash trackip]]
